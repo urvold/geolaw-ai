@@ -1,0 +1,81 @@
+body {
+  background-color: #0e0e0e;
+  color: #f1f1f1;
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 32px;
+  color: #00ff99;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #999;
+  margin-bottom: 20px;
+}
+
+.chat-box {
+  background-color: #1c1c1c;
+  border-radius: 10px;
+  padding: 15px;
+  height: 400px;
+  overflow-y: auto;
+  margin-bottom: 15px;
+}
+
+.message {
+  margin: 10px 0;
+  padding: 10px 15px;
+  border-radius: 10px;
+  max-width: 90%;
+  line-height: 1.4;
+}
+
+.message.user {
+  background-color: #007aff;
+  align-self: flex-end;
+  margin-left: auto;
+}
+
+.message.ai {
+  background-color: #333;
+}
+
+.input-box {
+  display: flex;
+  gap: 10px;
+}
+
+#userInput {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+#sendBtn {
+  background-color: #00ff99;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#sendBtn:hover {
+  background-color: #00cc77;
+}
